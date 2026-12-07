@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T20:40:47+09:00",
+ "collected_at": "2026-12-07T13:37:56+09:00",
  "trip": {
   "origin": "ICN",
   "destination": "TAG",
@@ -19,8 +19,8 @@
  "search_status": null,
  "api_quota": {
   "limit": 20,
-  "remaining": 18,
-  "reset_seconds": 2338035
+  "remaining": 17,
+  "reset_seconds": 2104206
  },
  "direct_only": true,
  "listed_best": null,
